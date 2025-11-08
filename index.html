@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>storage</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <script src="./index.js" defer></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="text-center mb-4">
+      <h3>Vanilla JavaScript and LocalStorage CRUD project</h3>
+    </header>
+    <div class="container-fluid">
+      <form class="row">
+        <div class="col-6" id="inputDiv">
+          <div class="mb-3">
+            <label for="productCode" class="form-label">Product Code</label>
+            <input
+              type="text"
+              class="form-control"
+              id="productCode"
+              placeholder="enter only numbers..."
+              aria-describedby="productNameHelp"
+            />
+          </div>
+          <div class="mb-3">
+            <label for="productName" class="form-label">Product Name</label>
+            <input
+              type="text"
+              class="form-control"
+              id="productName"
+              aria-describedby="productNameHelp"
+            />
+          </div>
+          <div class="mb-3">
+            <label for="productQuantity" class="form-label"
+              >Product Quantity</label
+            >
+            <input
+              type="text"
+              class="form-control"
+              placeholder="enter only numbers..."
+              id="productQuantity"
+              aria-describedby="productNameHelp"
+            />
+          </div>
+          <button type="button" class="btn btn-secondary btn-lg" id="insert">
+            Insert new
+          </button>
+          <button type="button" class="btn btn-secondary btn-lg" id="edit">
+            Edit item
+          </button>
+          <button type="button" class="btn btn-secondary btn-lg" id="delete">
+            Delte from LS
+          </button>
+        </div>
+        <div class="col-6" id="findDiv">
+          <h5 class="text-center mb-4">Find product by Code</h5>
+          <div class="mb-3">
+            <label for="findProductCode" class="form-label">Product Code</label>
+            <input
+              type="text"
+              class="form-control"
+              placeholder="enter only numbers..."
+              id="findProductCode"
+              aria-describedby="productNameHelp"
+            />
+          </div>
+          <button type="button" class="btn btn-secondary btn-lg" id="select">
+            Select from LS
+          </button>
+          <div class="mt-2" id="selectTableDiv"></div>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
